@@ -1,20 +1,20 @@
 {
-  "name": "hydride",
-  "package": "hydride",
-  "version": "1.0.0",
-  "title": "مكتبة hydride — مكتبة hydride للغة APL للغة APL",
-  "description": "مكتبة hydride للغة APL. كلمات عربية للغة APL تلف حزمة hydride.",
-  "entry": "hydride_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "hydride"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "hydride"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-hydride"
+ "name": "hydride",
+ "package": "hydride",
+ "version": "1.0.0",
+ "title": "مكتبة hydride للغة APL",
+ "description": "مكتبة hydride للغة APL. كلمات عربية للغة APL تلف حزمة hydride.",
+ "entry": "hydride_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "hydride"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "hydride"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-hydride"
 }
