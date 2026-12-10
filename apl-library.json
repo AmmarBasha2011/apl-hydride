@@ -3,7 +3,7 @@
  "package": "hydride",
  "version": "1.0.0",
  "title": "مكتبة hydride للغة APL",
- "description": "مكتبة hydride للغة APL. كلمات عربية للغة APL تلف حزمة hydride.",
+ "description": "إضافة ذرّات الهيدروجين إلى النماذج الجزيئية بأسماء عربية: مكتبة أسماء الذرّات وإضافتها.",
  "entry": "hydride_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
